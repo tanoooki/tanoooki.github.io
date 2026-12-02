@@ -1,0 +1,108 @@
+/* Ajustes de conteúdo e leitura sobre a estrutura original do portfólio. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+h4 { margin: 0; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #b78900; outline-offset: 5px; }
+.skip-link { position: fixed; top: -100px; left: 12px; padding: 14px; background: #ffd700; color: #141414; z-index: 2000; }
+.skip-link:focus { top: 12px; }
+.header { gap: 24px; padding: 22px 40px; }
+.header-name { font-size: 1.3rem; font-weight: bold; }
+.header-menu a { color: #e0e0e0; padding: 10px 12px; }
+.header-menu::after { content: none; }
+.introducao { padding-top: 72px; padding-bottom: 80px; }
+.introducao > img { border-radius: 4px; }
+.introducao h1 { font-size: clamp(2.6rem, 4.2vw, 4rem); margin: 18px 0 24px; }
+.introducao .intro-location { font-size: 1rem; }
+.intro-specialty { display: block; font-size: .49em; line-height: 1.35; margin-top: 16px; }
+.introducao .intro-summary { font-size: 1.25rem; line-height: 1.6; max-width: 48ch; }
+.intro-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 28px; }
+.button-primary, .button-secondary { display: inline-block; padding: 14px 18px; border-radius: 4px; font-weight: bold; color: #141414; border: 1px solid #b8b8b8; }
+.button-primary { background: #ffd700; border-color: #ffd700; }
+.button-secondary { background: #f5f5f5; }
+.text-link { color: #141414; text-decoration: underline; text-underline-offset: 4px; }
+.experiencia-container, .formacao-container { padding-top: 88px; padding-bottom: 88px; }
+.subtitulo-experiencia, .subtitulo-formacao, .subtitulo { font-size: 3rem; max-width: none; word-break: normal; }
+.empresa { padding: 26px; gap: 16px; }
+.experiencia-card, .projeto-card { display: flex; flex-direction: column; align-items: flex-start; }
+.empresa-titulo { font-size: 1.4rem; line-height: 1.25; }
+.empresa-texto { font-size: 1rem; line-height: 1.6; }
+.case-status { font-size: .8rem; text-transform: uppercase; letter-spacing: .045em; color: #525252; line-height: 1.5; }
+.case-role { color: #525252; }
+.empresa-habilidades { gap: 8px; }
+.botao-node { border: 1px solid #80bd4b; }
+.botao-node:hover { background: #80bd4b; }
+.botao-postgresql { border: 1px solid #336791; }
+.botao-postgresql:hover { background: #336791; color: #fff; }
+.botao-gis { border: 1px solid #80b34d; }
+.botao-gis:hover { background: #80b34d; }
+.botao-python { border: 1px solid #ffd343; }
+.botao-python:hover { background: #ffd343; }
+.botao-dotnet { border: 1px solid #512bd4; }
+.botao-dotnet:hover { background: #512bd4; color: #fff; }
+.botao-hid { border: 1px solid #737373; }
+.botao-hid:hover { background: #737373; color: #fff; }
+.botao-typescript { border: 1px solid #3178c6; }
+.botao-typescript:hover { background: #3178c6; color: #fff; }
+.botao-fastify { border: 1px solid #141414; }
+.botao-fastify:hover { background: #141414; color: #fff; }
+.botao-sse { border: 1px solid #519aba; }
+.botao-sse:hover { background: #519aba; }
+.botao-relatorios { border: 1px solid #8872a2; }
+.botao-relatorios:hover { background: #8872a2; }
+.case-heading { margin-top: 8px; }
+.case-list { display: grid; gap: 20px; }
+.case-list li { border-top: 1px solid #ddd; padding-top: 20px; }
+.case-list h4 { margin-bottom: 8px; font-size: 1rem; }
+.case-list p { color: #525252; line-height: 1.6; }
+.projetos { padding-top: 80px; padding-bottom: 80px; }
+.section-intro { font-size: 1.25rem; line-height: 1.5; margin-bottom: 28px; color: #525252; }
+.previous-projects { border-top: 1px solid #ddd; padding-top: 24px; }
+.previous-projects p { margin: 14px 0; }
+.previous-projects li { margin-top: 14px; }
+.previous-projects a { text-decoration: underline; text-underline-offset: 4px; }
+.previous-projects h3 { font-size: 1.125rem; }
+.previous-projects h4 { font-size: 1rem; }
+.previous-project-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.faculdade-lista { width: 100%; }
+.faculdade-curso { margin-bottom: 24px; }
+.formacao-extra h3 { font-size: .875rem; color: #b8b8b8; }
+.cursos h3::after { content: none; }
+.cursos li { display: block; }
+.cursos a.certificados { display: flex; justify-content: space-between; gap: 16px; line-height: 1.5; padding: 14px; }
+.cursos a.certificados span { white-space: nowrap; color: #b8b8b8; }
+.formacao-extra span { color: #b8b8b8; }
+.footer-container { width: auto; padding: 90px 20px 50px; gap: 40px; flex-wrap: wrap; }
+.footer h2 { color: #fff; font-size: 2rem; margin-bottom: 20px; }
+.footer-contato li { font-size: 1.25rem; overflow-wrap: anywhere; }
+.curriculum-note { margin-top: 20px; max-width: 36ch; color: #b8b8b8; line-height: 1.5; }
+.footer-copy { padding: 0 20px 30px; }
+@media (max-width: 1050px) {
+  .header { padding: 18px 20px; flex-wrap: wrap; }
+  .introducao, .experiencia-container, .projetos, .formacao-container { gap: 48px; }
+  .subtitulo-experiencia, .subtitulo-formacao, .subtitulo { font-size: 2.5rem; }
+}
+@media (max-width: 800px) {
+  html { scroll-padding-top: 24px; }
+  .header { position: static; gap: 16px; align-items: flex-start; flex-direction: column; }
+  .header a { background: transparent; }
+  .header-menu { gap: 4px; justify-content: flex-start; }
+  .header-menu a { font-size: 1rem; padding: 10px 8px; }
+  .introducao, .experiencia-container, .projetos, .formacao-container { grid-template-columns: 1fr; gap: 32px; padding: 48px 24px; }
+  .introducao { grid-template-columns: minmax(130px, 1fr) 2fr; }
+  .subtitulo-experiencia, .subtitulo-formacao, .subtitulo { font-size: 2.5rem; max-width: none; word-break: normal; }
+  .empresa { padding: 22px; }
+  .footer-container { padding: 72px 24px 36px; }
+}
+@media (max-width: 600px) {
+  .introducao { grid-template-columns: 1fr; }
+  .introducao > img { width: 160px; height: 200px; object-fit: cover; object-position: top; }
+  .introducao h1 { font-size: clamp(2rem, 10vw, 2.75rem); }
+  .introducao h1::before { width: 30px; height: 10px; left: 0; }
+  .introducao .intro-summary { font-size: 1.125rem; }
+  .intro-specialty { font-size: .5em; }
+  .formacao-texto { margin-bottom: 32px; }
+  .cursos a.certificados { flex-direction: column; gap: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

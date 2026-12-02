@@ -1,3 +1,19 @@
+@font-face {
+    font-family: 'Fira Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/fira-sans-latin-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Fira Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/fira-sans-latin-700.woff2') format('woff2');
+}
+
 body {
     font-family: 'Fira Sans', Arial, sans-serif;
     margin: 0px;

@@ -1,21 +1,16 @@
-const menuItems = document.querySelectorAll(".header a");
+const menuItems = document.querySelectorAll('.header-menu a');
 
-menuItems.forEach(item => {
-    item.addEventListener("click", scrollToIdOnClick);
-})
-
-function scrollToIdOnClick(event) {
-    event.preventDefault();
-    const element = event.target;
-    const id = element.getAttribute('href');
-    const to = document.querySelector(id) .offsetTop;
-
-
-    window.scroll({
-        top: to,
-        behavior: "smooth"
+function updateActiveLink() {
+    menuItems.forEach((item) => {
+        if (item.hash === window.location.hash) {
+            item.classList.add('ativo');
+            item.setAttribute('aria-current', 'location');
+        } else {
+            item.classList.remove('ativo');
+            item.removeAttribute('aria-current');
+        }
     });
 }
-if (window.SimpleAnime) {
-new SimpleAnime();
-}
+
+window.addEventListener('hashchange', updateActiveLink);
+updateActiveLink();
