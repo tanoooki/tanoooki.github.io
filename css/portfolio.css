@@ -106,3 +106,22 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #b78900; outline-off
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.spatial-demo {
+  width: 100%;
+  margin: 0;
+}
+
+.spatial-demo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.spatial-demo figcaption {
+  margin-top: 8px;
+  color: #525252;
+  font-size: .875rem;
+  line-height: 1.5;
+}
