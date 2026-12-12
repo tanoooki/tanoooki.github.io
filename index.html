@@ -307,14 +307,24 @@
           <article class="empresa projeto-card">
             <p class="case-status">Protótipo experimental · Projeto pessoal</p>
             <h3 class="empresa-titulo">Galaxy Spatial</h3>
-            <figure class="spatial-demo">
-              <img src="./img/NeonLoop.png" width="960" height="400" loading="lazy" decoding="async"
-                alt="Mapa em falsas cores destacando diferenças nas bordas da toalha azul, na argola e na bancada.">
-              <figcaption>
-                NeonLoop · Mapa de diferenças RGB entre duas reconstruções da mesma captura.
-                B0 usa apenas RGB. C7 combina todas as fontes compatíveis.
-              </figcaption>
-            </figure>
+            <div class="spatial-demos">
+              <figure class="spatial-demo">
+                <img src="./img/SpatialReconstrucao.gif" width="440" height="310" loading="lazy" decoding="async"
+                  alt="Vista navegável da toalha azul e de sua argola em diferentes ângulos.">
+                <figcaption>
+                  Reconstrução 3D. A câmera se move em torno da toalha e da argola para mostrar
+                  as dobras do tecido e a profundidade da cena.
+                </figcaption>
+              </figure>
+              <figure class="spatial-demo">
+                <img src="./img/NeonLoop.gif" width="440" height="260" loading="lazy" decoding="async"
+                  alt="Mapa animado em falsas cores que destaca diferenças nas bordas da toalha, na argola e na bancada.">
+                <figcaption>
+                  NeonLoop. Mapa de diferenças RGB entre duas reconstruções da mesma captura.
+                  B0 usa apenas RGB. C7 combina todas as fontes compatíveis.
+                </figcaption>
+              </figure>
+            </div>
             <p class="empresa-texto">
               Pesquisa e experimentação de reconstrução 3D a partir de vídeos e fotografias, usando
               Gaussian Splatting para produzir cenas navegáveis no navegador.
