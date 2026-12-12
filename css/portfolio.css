@@ -128,8 +128,44 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #b78900; outline-off
 
 .spatial-demos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   gap: 16px;
   width: 100%;
+}
+
+.header-navigation,
+.language-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.header-navigation {
+  gap: 8px 20px;
+}
+
+.language-menu {
+  gap: 4px;
+}
+
+.language-menu a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 6px;
+  color: #e0e0e0;
+  font-size: .875rem;
+}
+
+.language-menu a:hover,
+.language-menu a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+@media (min-width: 801px) {
+  .spatial-demos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }

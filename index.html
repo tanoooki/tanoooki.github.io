@@ -16,8 +16,13 @@
     <link rel="stylesheet" href="./css/formacao.css">
     <link rel="stylesheet" href="./css/footer.css">
     <link rel="stylesheet" href="./css/experiencia.css">
-    <link rel="stylesheet" href="./css/portfolio.css">
+    <link rel="stylesheet" href="./css/portfolio.css?v=3">
     <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://tanoooki.github.io/">
+    <link rel="alternate" hreflang="pt-BR" href="https://tanoooki.github.io/">
+    <link rel="alternate" hreflang="en" href="https://tanoooki.github.io/en/">
+    <link rel="alternate" hreflang="es" href="https://tanoooki.github.io/es/">
+    <link rel="alternate" hreflang="x-default" href="https://tanoooki.github.io/">
   </head>
   <body id="inicio">
     <a class="skip-link" href="#conteudo">
@@ -27,30 +32,37 @@
       <a class="header-name" href="#inicio">
         Augusto Schritke de Jesus
       </a>
-      <nav aria-label="Navegação principal">
-        <ul class="header-menu">
-          <li>
-            <a href="#experiencia">
-              Experiência
-            </a>
-          </li>
-          <li>
-            <a href="#projetos">
-              Projetos
-            </a>
-          </li>
-          <li>
-            <a href="#formacao">
-              Formação
-            </a>
-          </li>
-          <li>
-            <a href="#contato">
-              Contato
-            </a>
-          </li>
-        </ul>
-      </nav>
+      <div class="header-navigation">
+        <nav aria-label="Navegação principal">
+          <ul class="header-menu">
+            <li>
+              <a href="#experiencia">
+                Experiência
+              </a>
+            </li>
+            <li>
+              <a href="#projetos">
+                Projetos
+              </a>
+            </li>
+            <li>
+              <a href="#formacao">
+                Formação
+              </a>
+            </li>
+            <li>
+              <a href="#contato">
+                Contato
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="language-menu" aria-label="Idioma">
+          <a href="/" hreflang="pt-BR" lang="pt-BR" aria-label="Português" aria-current="page"><img src="./img/flag-br.svg" width="18" height="12" alt=""> PT</a>
+          <a href="/en/" hreflang="en" lang="en" aria-label="English"><img src="./img/flag-us.svg" width="18" height="12" alt=""> EN</a>
+          <a href="/es/" hreflang="es" lang="es" aria-label="Español"><img src="./img/flag-es.svg" width="18" height="12" alt=""> ES</a>
+        </nav>
+      </div>
     </header>
     <main id="conteudo" tabindex="-1">
       <section class="introducao" aria-labelledby="titulo">
@@ -307,35 +319,33 @@
           <article class="empresa projeto-card">
             <p class="case-status">Protótipo experimental · Projeto pessoal</p>
             <h3 class="empresa-titulo">Galaxy Spatial</h3>
+            <p class="empresa-texto">
+              Galaxy Spatial é um projeto de reconstrução 3D de ambientes a partir de vídeos e fotos com
+              Gaussian Splatting. O protótipo inclui um app Android para gravar sessões do ARCore e coletar
+              nuvens de pontos, além de um visualizador web para navegar e comparar reconstruções.
+            </p>
             <div class="spatial-demos">
               <figure class="spatial-demo">
                 <img src="./img/SpatialReconstrucao.gif" width="440" height="310" loading="lazy" decoding="async"
                   alt="Vista navegável da toalha azul e de sua argola em diferentes ângulos.">
                 <figcaption>
-                  Reconstrução 3D. A câmera se move em torno da toalha e da argola para mostrar
-                  as dobras do tecido e a profundidade da cena.
+                  Reconstrução 3D · B0, treinada com as imagens RGB da câmera.
                 </figcaption>
               </figure>
               <figure class="spatial-demo">
                 <img src="./img/NeonLoop.gif" width="440" height="260" loading="lazy" decoding="async"
                   alt="Mapa animado em falsas cores que destaca diferenças nas bordas da toalha, na argola e na bancada.">
                 <figcaption>
-                  NeonLoop. Mapa de diferenças RGB entre duas reconstruções da mesma captura.
-                  B0 usa apenas RGB. C7 combina todas as fontes compatíveis.
+                  NeonLoop · Mapa de diferenças RGB entre B0 e C7, que combina dados espaciais adicionais.
                 </figcaption>
               </figure>
             </div>
             <p class="empresa-texto">
-              Pesquisa e experimentação de reconstrução 3D a partir de vídeos e fotografias, usando
-              Gaussian Splatting para produzir cenas navegáveis no navegador.
-            </p>
-            <p class="empresa-texto">
-              <strong>Contribuição:</strong> Definição de objetivos e critérios visuais, experimentação
-              e avaliação dos resultados com apoio de agentes.
-            </p>
-            <p class="empresa-texto">
-              <strong>Estágio atual:</strong> Prova de conceito local com processamento via API e modelo
-              navegável no navegador. Qualidade visual, cobertura e continuidade espacial seguem em avaliação.
+              <strong>O estudo da toalha azul.</strong> Usei a mesma gravação para testar o que os dados
+              espaciais acrescentam à reconstrução. O primeiro GIF mostra a versão treinada só com as imagens
+              da câmera. No segundo, o NeonLoop destaca onde essa versão e a que combina dados adicionais
+              divergem visualmente. O objetivo é entender quais combinações ajudam a preservar superfícies
+              planas sem perder detalhes como as dobras do tecido e o contorno da argola.
             </p>
           </article>
           <section class="previous-projects" aria-labelledby="titulo-estudos">
